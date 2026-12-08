@@ -1,0 +1,10 @@
+FUNKCJE
+1. Napisz funkcję factorial która liczy silnię.
+2. Napisz funkcję prod, która przyjmuje listę i zwraca iloczyn wszystkich jej elementów.
+3. Napisz funkcję kóra sprawdzi, czy podana liczba jest pierwsza.
+4. Napisz funkcję, która sprawdzi, czy podana funkcja jest sumą mniejszych od niej jej dzielników (tzw. liczby doskonałe).
+5. Napisz funkcję, która dla argumentów x1, x2, y1, y2 obliczy odległośc między punktami (x1, x2), (y1, y2).
+6. Napisz funkcję, która dla podanej listy punktów na płaszczyźnie obliczy długość łamanej o końcach w tych punktach. Użyj funkcji napisanej w poprzednim podpunkcie.
+7. Napisz funckję, która przyjmuje inną funkcję f, argument x i wypisuje, czy f(x) > 0.
+8. Napisz funckję, która przyjmuje inną funkcję f oraz dwie listy reprezentujące kolejno dziedzinę i przeciwdziedzinę. Funkcja ma sprawdzić, czy f jest surjekcją.
+9. Napisz funckję, która przyjmuje inną funkcję f oraz dwie listy reprezentujące kolejno dziedzinę i przeciwdziedzinę. Funkcja ma sprawdzić, czy f jest iniekcją.
